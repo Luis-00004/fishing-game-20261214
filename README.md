@@ -4,6 +4,8 @@
 
 # Tide Shadow
 
+Entry for the make.fun bounty: https://make.fun/c/best-fishing-game-20261213-1200
+
 A dawn-estuary fishing game with a twist: **the fish strike the lure's
 shadow, not the lure.** Cast into the current, drift the lure until its long
 shadow covers a fish *and* lines up with the tidal flow running through that
